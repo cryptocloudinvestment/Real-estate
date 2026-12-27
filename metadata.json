@@ -1,0 +1,8 @@
+{
+  "name": "OIK Optimum Concept Nig. Ltd.",
+  "description": "Luxury real estate sales, serviced land acquisition, commercial leasing, and property advisory in Port Harcourt. Km 5 Ahoada East - West Rd, Rumuodara. V26P+XG. Call 08033133990.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
