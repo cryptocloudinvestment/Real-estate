@@ -1,6 +1,6 @@
 import { motion } from 'motion/react';
 import { ArrowUpRight } from 'lucide-react';
-import { OIK_CONTACT } from '../../data/realEstateData';
+import { OIK_CONTACT, REAL_ESTATE_IMAGES } from '../../data/realEstateData';
 import {
   ArchitecturalReveal,
   CounterNumber,
@@ -101,7 +101,7 @@ export function EstateVisionBand({ onBookViewing }: EstateVisionBandProps) {
               className="h-full w-full"
             >
               <SafeImage
-                src="/src/assets/images/realestate_hero_penthouse_1798363785802.jpg"
+                src={REAL_ESTATE_IMAGES.penthouse}
                 alt="Double-height luxury penthouse living room curated by OIK Optimum Concept"
                 className="h-full w-full object-cover"
               />

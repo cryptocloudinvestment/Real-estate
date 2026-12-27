@@ -1,3 +1,19 @@
+import mansionImage from '../assets/images/realestate_hero_mansion_1798363784628.jpg';
+import penthouseImage from '../assets/images/realestate_hero_penthouse_1798363785802.jpg';
+import estateImage from '../assets/images/realestate_hero_estate_1798363786050.jpg';
+import residentialImage from '../assets/images/realestate_service_residential_1798363786458.jpg';
+import landImage from '../assets/images/realestate_service_land_1798363787033.jpg';
+import commercialImage from '../assets/images/realestate_service_commercial_1798363787419.jpg';
+
+export const REAL_ESTATE_IMAGES = {
+  mansion: mansionImage,
+  penthouse: penthouseImage,
+  estate: estateImage,
+  residential: residentialImage,
+  land: landImage,
+  commercial: commercialImage,
+};
+
 export interface HeroScene {
   id: string;
   image: string;
@@ -94,7 +110,7 @@ export const OPENING_HOURS: DayHours[] = [
 export const HERO_SCENES: HeroScene[] = [
   {
     id: 'mansion-twilight',
-    image: '/src/assets/images/realestate_hero_mansion_1798363784628.jpg',
+    image: REAL_ESTATE_IMAGES.mansion,
     kicker: 'Port Harcourt Real Estate · Rumuodara Corridor',
     headlineLine1: 'Signature estates crafted',
     headlineAccent: 'for generational living.',
@@ -105,7 +121,7 @@ export const HERO_SCENES: HeroScene[] = [
   },
   {
     id: 'penthouse-sunset',
-    image: '/src/assets/images/realestate_hero_penthouse_1798363785802.jpg',
+    image: REAL_ESTATE_IMAGES.penthouse,
     kicker: 'Private Brokerage & Executive Residences',
     headlineLine1: 'Spaces designed with',
     headlineAccent: 'quiet architectural poise.',
@@ -116,7 +132,7 @@ export const HERO_SCENES: HeroScene[] = [
   },
   {
     id: 'gated-estate',
-    image: '/src/assets/images/realestate_hero_estate_1798363786050.jpg',
+    image: REAL_ESTATE_IMAGES.estate,
     kicker: 'Master-Planned Land & Commercial Assets',
     headlineLine1: 'Clear titles. Prime corridors.',
     headlineAccent: 'Enduring asset value.',
@@ -152,7 +168,7 @@ export const SERVICES: RealEstateService[] = [
       'Full handover coordination and key transfer',
     ],
     timeline: 'Inspections arranged 7 days a week',
-    image: '/src/assets/images/realestate_service_residential_1798363786458.jpg',
+    image: REAL_ESTATE_IMAGES.residential,
     alt: 'Contemporary luxury duplex exterior with cantilevered dark roofline and limestone walls',
     featuredSpan: 'wide',
   },
@@ -169,7 +185,7 @@ export const SERVICES: RealEstateService[] = [
       'Clean Deed of Conveyance processing support',
     ],
     timeline: 'Verified dossier before deposit',
-    image: '/src/assets/images/realestate_service_land_1798363787033.jpg',
+    image: REAL_ESTATE_IMAGES.land,
     alt: 'Aerial view of surveyed green serviced estate land plots with paved boulevards at golden hour',
     featuredSpan: 'narrow',
   },
@@ -186,7 +202,7 @@ export const SERVICES: RealEstateService[] = [
       'Yield positioning for plaza and building owners',
     ],
     timeline: 'Direct East–West Road access',
-    image: '/src/assets/images/realestate_service_commercial_1798363787419.jpg',
+    image: REAL_ESTATE_IMAGES.commercial,
     alt: 'Sleek modern glass commercial office and retail plaza illuminated at dusk',
     featuredSpan: 'narrow',
   },
@@ -203,7 +219,7 @@ export const SERVICES: RealEstateService[] = [
       'Milestone site reporting for absentee owners',
     ],
     timeline: 'Tailored to project scale',
-    image: '/src/assets/images/realestate_hero_estate_1798363786050.jpg',
+    image: REAL_ESTATE_IMAGES.estate,
     alt: 'Master-planned contemporary residential estate with manicured boulevards and villas',
     featuredSpan: 'wide',
   },
@@ -252,7 +268,7 @@ export const PORTFOLIO_SHOWCASE: PortfolioCategoryItem[] = [
     specification: '4–5 Bed Detached · Private Compound',
     summary:
       'Architectural duplexes balancing generous parking, recessed terrace shading, and tranquil private courtyards minutes from East–West Road.',
-    image: '/src/assets/images/realestate_service_residential_1798363786458.jpg',
+    image: REAL_ESTATE_IMAGES.residential,
     alt: 'Luxury detached family duplex with stone cladding and warm soffit lights',
   },
   {
@@ -263,7 +279,7 @@ export const PORTFOLIO_SHOWCASE: PortfolioCategoryItem[] = [
     specification: 'Pool Terrace · Smart Glazing',
     summary:
       'Statement homes crafted for entertaining, with double-height living volumes, deep overhangs, and refined stone-and-timber materiality.',
-    image: '/src/assets/images/realestate_hero_mansion_1798363784628.jpg',
+    image: REAL_ESTATE_IMAGES.mansion,
     alt: 'Executive modern villa at twilight with illuminated swimming pool',
   },
   {
@@ -274,7 +290,7 @@ export const PORTFOLIO_SHOWCASE: PortfolioCategoryItem[] = [
     specification: 'Panoramic Windows · Private Lift Lobby',
     summary:
       'Lock-and-leave residences suited to senior executives, oil-and-gas consultants, and diaspora investors seeking effortless luxury.',
-    image: '/src/assets/images/realestate_hero_penthouse_1798363785802.jpg',
+    image: REAL_ESTATE_IMAGES.penthouse,
     alt: 'Luxury penthouse salon at sunset with double-height glazing',
   },
   {
@@ -285,7 +301,7 @@ export const PORTFOLIO_SHOWCASE: PortfolioCategoryItem[] = [
     specification: 'Surveyed · Gated Perimeter',
     summary:
       'Clean, build-ready plots positioned along expanding road infrastructure with clear access corridors and verifiable survey beacons.',
-    image: '/src/assets/images/realestate_service_land_1798363787033.jpg',
+    image: REAL_ESTATE_IMAGES.land,
     alt: 'Surveyed residential estate plots with paved asphalt roads at sunset',
   },
   {
@@ -296,7 +312,7 @@ export const PORTFOLIO_SHOWCASE: PortfolioCategoryItem[] = [
     specification: 'Double-Height Lobby · Stone Forecourt',
     summary:
       'Prestigious commercial environments engineered for banking halls, corporate headquarters, showrooms, and specialty retail.',
-    image: '/src/assets/images/realestate_service_commercial_1798363787419.jpg',
+    image: REAL_ESTATE_IMAGES.commercial,
     alt: 'Modern dark-framed commercial plaza with glowing double-height glass lobby',
   },
   {
@@ -307,7 +323,7 @@ export const PORTFOLIO_SHOWCASE: PortfolioCategoryItem[] = [
     specification: 'Multi-Plot Allocations · Road Layout',
     summary:
       'Bulk acreage and estate-layout allocations tailored for cooperative groups, private developers, and generational land banking.',
-    image: '/src/assets/images/realestate_hero_estate_1798363786050.jpg',
+    image: REAL_ESTATE_IMAGES.estate,
     alt: 'Aerial view of master-planned residential estate with tree-lined roads',
   },
 ];
