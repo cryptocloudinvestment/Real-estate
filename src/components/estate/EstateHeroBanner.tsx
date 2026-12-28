@@ -57,7 +57,7 @@ export function EstateHeroBanner({
       aria-label="Featured real estate showcase"
       className="relative flex min-h-[100svh] w-full flex-col justify-end overflow-hidden bg-[#090A0D]"
     >
-      {/* Background cinematic crossfade reel with scroll parallax */}
+      {/* Property-photo slideshow with scroll parallax */}
       <motion.div
         style={{ y: mediaY, scale: mediaScale }}
         className="absolute inset-0 z-0 will-change-transform"

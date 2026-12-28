@@ -1,17 +1,15 @@
-import mansionImage from '../assets/images/realestate_hero_mansion_1798363784628.jpg';
-import penthouseImage from '../assets/images/realestate_hero_penthouse_1798363785802.jpg';
-import estateImage from '../assets/images/realestate_hero_estate_1798363786050.jpg';
-import residentialImage from '../assets/images/realestate_service_residential_1798363786458.jpg';
-import landImage from '../assets/images/realestate_service_land_1798363787033.jpg';
-import commercialImage from '../assets/images/realestate_service_commercial_1798363787419.jpg';
+import smartDuplexImage from '../../pic/06b2edfc91c682-5-bedroom-smart-duplex-for-sale-enugu-enugu_cleanup.webp';
+import fiveBedroomDuplexImage from '../../pic/06b2edcdd45f9b-5-bedroom-duplex-detached-duplexes-for-sale-enugu-enugu_cleanup.webp';
+import fourBedroomDetachedImage from '../../pic/06adbcd884921c-4-bedroom-detached-house-detached-duplexes-for-sale-enugu-enugu_cleanup.webp';
+import luxuryDuplexImage from '../../pic/06a65066adc755-luxury-5-bedroom-duplex-with-excellent-facilities-detached-duplexes-for-sale-enugu-enugu_cleanup.webp';
+import independenceLayoutDuplexImage from '../../pic/069f406be68be9-luxury-5-bedroom-newly-built-duplex-detached-duplexes-for-sale-independence-layout-enugu-enugu_cleanup (1).jpeg';
 
-export const REAL_ESTATE_IMAGES = {
-  mansion: mansionImage,
-  penthouse: penthouseImage,
-  estate: estateImage,
-  residential: residentialImage,
-  land: landImage,
-  commercial: commercialImage,
+export const ENUGU_PROPERTY_IMAGES = {
+  smartDuplex: smartDuplexImage,
+  fiveBedroomDuplex: fiveBedroomDuplexImage,
+  fourBedroomDetached: fourBedroomDetachedImage,
+  luxuryDuplex: luxuryDuplexImage,
+  independenceLayoutDuplex: independenceLayoutDuplexImage,
 };
 
 export interface HeroScene {
@@ -21,7 +19,6 @@ export interface HeroScene {
   headlineLine1: string;
   headlineAccent: string;
   subline: string;
-  locationNote: string;
   alt: string;
 }
 
@@ -86,7 +83,7 @@ export const OIK_CONTACT = {
   phoneRaw: '08033133990',
   phoneHref: 'tel:+2348033133990',
   whatsappHref:
-    'https://wa.me/2348033133990?text=Hello%20OIK%20Optimum%20Concept%20Nig.%20Ltd.%2C%20I%20would%20like%20to%20book%20a%20property%20viewing%20in%20Port%20Harcourt.',
+    'https://wa.me/2348033133990?text=Hello%20OIK%20Optimum%20Concept%20Nig.%20Ltd.%2C%20I%20would%20like%20to%20enquire%20about%20a%20property.',
   mapsHref:
     'https://www.google.com/maps/search/?api=1&query=V26P%2BXG+Port+Harcourt+Rivers+Nigeria',
 } as const;
@@ -109,37 +106,54 @@ export const OPENING_HOURS: DayHours[] = [
 
 export const HERO_SCENES: HeroScene[] = [
   {
-    id: 'mansion-twilight',
-    image: REAL_ESTATE_IMAGES.mansion,
-    kicker: 'Port Harcourt Real Estate · Rumuodara Corridor',
-    headlineLine1: 'Signature estates crafted',
-    headlineAccent: 'for generational living.',
+    id: 'smart-duplex-enugu',
+    image: ENUGU_PROPERTY_IMAGES.smartDuplex,
+    kicker: 'Five-Bedroom Smart Duplex · Enugu',
+    headlineLine1: 'A modern duplex',
+    headlineAccent: 'designed to stand apart.',
     subline:
-      'Private residential sales, verified land acquisition, and commercial leasing anchored along Port Harcourt’s most strategic growth corridor.',
-    locationNote: 'Km 5 Ahoada East – West Rd · V26P+XG Port Harcourt',
-    alt: 'Modern luxury cantilevered villa at twilight with glowing glass walls and infinity pool',
+      'A two-storey home with a glass-front balcony, crisp geometric lines, and a broad paved forecourt.',
+    alt: 'Modern five-bedroom duplex with a glass balcony and brightly lit exterior.',
   },
   {
-    id: 'penthouse-sunset',
-    image: REAL_ESTATE_IMAGES.penthouse,
-    kicker: 'Private Brokerage & Executive Residences',
-    headlineLine1: 'Spaces designed with',
-    headlineAccent: 'quiet architectural poise.',
+    id: 'five-bedroom-duplex-enugu',
+    image: ENUGU_PROPERTY_IMAGES.fiveBedroomDuplex,
+    kicker: 'Five-Bedroom Detached Duplex · Enugu',
+    headlineLine1: 'Room to arrive.',
+    headlineAccent: 'Space to settle in.',
     subline:
-      'We connect discerning families, diaspora buyers, and corporate leaders with vetted homes and executive apartments ready for immediate handover.',
-    locationNote: 'Open 7 days · Morning & late-evening consultations',
-    alt: 'Double-height luxury penthouse living room at golden sunset with travertine floors',
+      'A white multi-level residence set behind a wide paved approach, with mature palms and exterior lighting.',
+    alt: 'White multi-level duplex at night with a wide paved compound and palm trees.',
   },
   {
-    id: 'gated-estate',
-    image: REAL_ESTATE_IMAGES.estate,
-    kicker: 'Master-Planned Land & Commercial Assets',
-    headlineLine1: 'Clear titles. Prime corridors.',
-    headlineAccent: 'Enduring asset value.',
+    id: 'four-bedroom-detached-enugu',
+    image: ENUGU_PROPERTY_IMAGES.fourBedroomDetached,
+    kicker: 'Four-Bedroom Detached Duplex · Enugu',
+    headlineLine1: 'Clean lines.',
+    headlineAccent: 'Thoughtful details.',
     subline:
-      'From serviced plots and gated communities to modern commercial plazas, every acquisition is verified, surveyed, and guided end to end.',
-    locationNote: 'Direct line: 0803 313 3990 · Rivers State',
-    alt: 'Aerial golden-hour view of a gated contemporary residential estate with landscaped boulevards',
+      'A white contemporary exterior with dark-framed windows, a gated paved yard, and visible rooftop water storage.',
+    alt: 'White contemporary duplex with dark exterior trim, a gated forecourt, and rooftop water tanks.',
+  },
+  {
+    id: 'luxury-five-bedroom-enugu',
+    image: ENUGU_PROPERTY_IMAGES.luxuryDuplex,
+    kicker: 'Luxury Five-Bedroom Duplex · Enugu',
+    headlineLine1: 'An expressive facade',
+    headlineAccent: 'with a warm welcome.',
+    subline:
+      'An angular modern frontage with a glass balcony, architectural accent lighting, and a generous paved approach.',
+    alt: 'Modern five-bedroom duplex with an illuminated angular facade and paved driveway.',
+  },
+  {
+    id: 'independence-layout-duplex',
+    image: ENUGU_PROPERTY_IMAGES.independenceLayoutDuplex,
+    kicker: 'Independence Layout · Enugu',
+    headlineLine1: 'Newly built.',
+    headlineAccent: 'Ready to make your own.',
+    subline:
+      'A five-bedroom contemporary home with warm facade lighting, a walled drive, and a narrow landscaped edge.',
+    alt: 'Newly built five-bedroom duplex at night, with warm exterior lighting and a walled compound.',
   },
 ];
 
@@ -168,8 +182,8 @@ export const SERVICES: RealEstateService[] = [
       'Full handover coordination and key transfer',
     ],
     timeline: 'Inspections arranged 7 days a week',
-    image: REAL_ESTATE_IMAGES.residential,
-    alt: 'Contemporary luxury duplex exterior with cantilevered dark roofline and limestone walls',
+    image: ENUGU_PROPERTY_IMAGES.independenceLayoutDuplex,
+    alt: 'Newly built five-bedroom duplex with an illuminated exterior',
     featuredSpan: 'wide',
   },
   {
@@ -185,8 +199,8 @@ export const SERVICES: RealEstateService[] = [
       'Clean Deed of Conveyance processing support',
     ],
     timeline: 'Verified dossier before deposit',
-    image: REAL_ESTATE_IMAGES.land,
-    alt: 'Aerial view of surveyed green serviced estate land plots with paved boulevards at golden hour',
+    image: ENUGU_PROPERTY_IMAGES.fiveBedroomDuplex,
+    alt: 'Five-bedroom detached duplex exterior photographed at night',
     featuredSpan: 'narrow',
   },
   {
@@ -202,8 +216,8 @@ export const SERVICES: RealEstateService[] = [
       'Yield positioning for plaza and building owners',
     ],
     timeline: 'Direct East–West Road access',
-    image: REAL_ESTATE_IMAGES.commercial,
-    alt: 'Sleek modern glass commercial office and retail plaza illuminated at dusk',
+    image: ENUGU_PROPERTY_IMAGES.fourBedroomDetached,
+    alt: 'Modern four-bedroom detached house exterior in daylight',
     featuredSpan: 'narrow',
   },
   {
@@ -219,8 +233,8 @@ export const SERVICES: RealEstateService[] = [
       'Milestone site reporting for absentee owners',
     ],
     timeline: 'Tailored to project scale',
-    image: REAL_ESTATE_IMAGES.estate,
-    alt: 'Master-planned contemporary residential estate with manicured boulevards and villas',
+    image: ENUGU_PROPERTY_IMAGES.luxuryDuplex,
+    alt: 'Luxury five-bedroom duplex with illuminated exterior details at dusk',
     featuredSpan: 'wide',
   },
   {
@@ -261,70 +275,59 @@ export const SERVICE_OPTIONS = SERVICES.map((s) => s.title);
 
 export const PORTFOLIO_SHOWCASE: PortfolioCategoryItem[] = [
   {
-    id: 'rumuodara-villas',
+    id: 'smart-duplex-enugu',
     category: 'Residential',
-    title: 'Cantilevered Family Residences',
-    corridor: 'Rumuodara & Eliozu Axis',
-    specification: '4–5 Bed Detached · Private Compound',
+    title: 'Five-Bedroom Smart Duplex',
+    corridor: 'Enugu, Enugu',
+    specification: '5 Bedrooms · Detached Duplex',
     summary:
-      'Architectural duplexes balancing generous parking, recessed terrace shading, and tranquil private courtyards minutes from East–West Road.',
-    image: REAL_ESTATE_IMAGES.residential,
-    alt: 'Luxury detached family duplex with stone cladding and warm soffit lights',
+      'A contemporary two-storey home with a glass-front balcony, crisp geometric lines, and a broad paved forecourt.',
+    image: ENUGU_PROPERTY_IMAGES.smartDuplex,
+    alt: 'Modern five-bedroom duplex with a glass balcony and brightly lit exterior.',
   },
   {
-    id: 'twilight-estates',
+    id: 'five-bedroom-duplex-enugu',
     category: 'Residential',
-    title: 'Waterfront-Inspired Executive Villas',
-    corridor: 'GRA & Peter Odili Belt',
-    specification: 'Pool Terrace · Smart Glazing',
+    title: 'Five-Bedroom Detached Duplex',
+    corridor: 'Enugu, Enugu',
+    specification: '5 Bedrooms · Walled Compound',
     summary:
-      'Statement homes crafted for entertaining, with double-height living volumes, deep overhangs, and refined stone-and-timber materiality.',
-    image: REAL_ESTATE_IMAGES.mansion,
-    alt: 'Executive modern villa at twilight with illuminated swimming pool',
+      'A white multi-level residence set behind a wide paved approach, with mature palms and exterior lighting.',
+    image: ENUGU_PROPERTY_IMAGES.fiveBedroomDuplex,
+    alt: 'White multi-level duplex at night with a wide paved compound and palm trees.',
   },
   {
-    id: 'skyline-penthouses',
+    id: 'four-bedroom-detached-enugu',
     category: 'Residential',
-    title: 'Executive Penthouse Suites',
-    corridor: 'Prime Central Port Harcourt',
-    specification: 'Panoramic Windows · Private Lift Lobby',
+    title: 'Four-Bedroom Detached Duplex',
+    corridor: 'Enugu, Enugu',
+    specification: '4 Bedrooms · Contemporary Exterior',
     summary:
-      'Lock-and-leave residences suited to senior executives, oil-and-gas consultants, and diaspora investors seeking effortless luxury.',
-    image: REAL_ESTATE_IMAGES.penthouse,
-    alt: 'Luxury penthouse salon at sunset with double-height glazing',
+      'A clean white facade with dark-framed windows, a gated paved yard, and visible rooftop water storage.',
+    image: ENUGU_PROPERTY_IMAGES.fourBedroomDetached,
+    alt: 'White contemporary duplex with dark exterior trim, a gated forecourt, and rooftop water tanks.',
   },
   {
-    id: 'serviced-plots',
-    category: 'Land & Plots',
-    title: 'Serviced Dry-Land Estate Plots',
-    corridor: 'Ahoada East – West Corridor',
-    specification: 'Surveyed · Gated Perimeter',
+    id: 'luxury-five-bedroom-enugu',
+    category: 'Residential',
+    title: 'Luxury Five-Bedroom Duplex',
+    corridor: 'Enugu, Enugu',
+    specification: '5 Bedrooms · Illuminated Facade',
     summary:
-      'Clean, build-ready plots positioned along expanding road infrastructure with clear access corridors and verifiable survey beacons.',
-    image: REAL_ESTATE_IMAGES.land,
-    alt: 'Surveyed residential estate plots with paved asphalt roads at sunset',
+      'An angular modern frontage with a glass balcony, architectural accent lighting, and a generous paved approach.',
+    image: ENUGU_PROPERTY_IMAGES.luxuryDuplex,
+    alt: 'Modern five-bedroom duplex with an illuminated angular facade and paved driveway.',
   },
   {
-    id: 'corporate-plaza',
-    category: 'Commercial',
-    title: 'Flagship Retail & Office Plazas',
-    corridor: 'Rumuodara Junction & Arterial Roads',
-    specification: 'Double-Height Lobby · Stone Forecourt',
+    id: 'independence-layout-duplex',
+    category: 'Residential',
+    title: 'Newly Built Five-Bedroom Duplex',
+    corridor: 'Independence Layout, Enugu',
+    specification: '5 Bedrooms · Newly Built · Gated Compound',
     summary:
-      'Prestigious commercial environments engineered for banking halls, corporate headquarters, showrooms, and specialty retail.',
-    image: REAL_ESTATE_IMAGES.commercial,
-    alt: 'Modern dark-framed commercial plaza with glowing double-height glass lobby',
-  },
-  {
-    id: 'master-community',
-    category: 'Land & Plots',
-    title: 'Master-Planned Residential Parcels',
-    corridor: 'Greater Port Harcourt Expansion Zone',
-    specification: 'Multi-Plot Allocations · Road Layout',
-    summary:
-      'Bulk acreage and estate-layout allocations tailored for cooperative groups, private developers, and generational land banking.',
-    image: REAL_ESTATE_IMAGES.estate,
-    alt: 'Aerial view of master-planned residential estate with tree-lined roads',
+      'A fresh contemporary exterior with warm facade lighting, a walled drive, and a narrow landscaped edge.',
+    image: ENUGU_PROPERTY_IMAGES.independenceLayoutDuplex,
+    alt: 'Newly built five-bedroom duplex at night, with warm exterior lighting and a walled compound.',
   },
 ];
 

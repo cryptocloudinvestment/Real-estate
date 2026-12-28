@@ -1,10 +1,7 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowUpRight } from 'lucide-react';
-import {
-  PORTFOLIO_SHOWCASE,
-  type PortfolioCategoryItem,
-} from '../../data/realEstateData';
+import { PORTFOLIO_SHOWCASE } from '../../data/realEstateData';
 import {
   ArchitecturalReveal,
   LUXURY_EASE,
@@ -12,14 +9,9 @@ import {
   SafeImage,
 } from './EstateMotionPrimitives';
 
-type FilterCategory = 'All' | PortfolioCategoryItem['category'];
+type FilterCategory = 'All' | 'Residential';
 
-const FILTER_OPTIONS: FilterCategory[] = [
-  'All',
-  'Residential',
-  'Land & Plots',
-  'Commercial',
-];
+const FILTER_OPTIONS: FilterCategory[] = ['All', 'Residential'];
 
 interface EstatePortfolioShowcaseProps {
   onRequestInspection: (contextLabel: string) => void;
@@ -45,12 +37,12 @@ export function EstatePortfolioShowcase({
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between border-b border-black/12 pb-10">
           <div className="max-w-2xl">
             <p className="mb-3 text-xs md:text-sm font-semibold tracking-wide text-[#9E7C2F]">
-              Curated Portfolio Concepts · Port Harcourt Corridors
+              Featured Homes · Enugu, Nigeria
             </p>
             <h2 className="font-display text-balance text-[clamp(2.2rem,4vw,3.75rem)] font-semibold leading-[1.06] tracking-[-0.015em] text-[#0D0F14]">
-              <RevealLine>Explore residences, land,</RevealLine>
+              <RevealLine>Five homes, each with</RevealLine>
               <RevealLine delay={0.1}>
-                <span className="italic font-medium text-[#8C6B23]">and flagship spaces.</span>
+                <span className="italic font-medium text-[#8C6B23]">its own character.</span>
               </RevealLine>
             </h2>
           </div>
@@ -159,7 +151,7 @@ export function EstatePortfolioShowcase({
         </motion.div>
 
         <ArchitecturalReveal delay={0.1} className="mt-10 text-xs text-[#5B6270]">
-          Listings and allocations vary weekly by corridor availability. Contact 0803 313 3990 for current verified inventory across Rumuodara, Eliozu, and Greater Port Harcourt.
+          Photos show homes in Enugu, including Independence Layout. Contact 0803 313 3990 to confirm current availability, prices, and property details.
         </ArchitecturalReveal>
       </div>
     </section>
